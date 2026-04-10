@@ -1,0 +1,19 @@
+{
+  "active": "default",
+  "profiles": [
+    {
+      "name": "default",
+      "tenantId": "ea9ab275-2223-432d-bf97-748e3d46a87c",
+      "environment": "production",
+      "companyName": "My Company",
+      "companyId": "0787b592-bb15-f111-ac69-7ced8db4710e",
+      "publisher": "pos",
+      "apiGroup": "integration",
+      "apiVersion": "v1.0",
+      "postMode": "odata_company",
+      "postCodeunit": "POSIntegrationAPI_PostPOSTransaction",
+      "postEntitySet": "posSales",
+      "timeoutMs": 15000
+    }
+  ]
+}
